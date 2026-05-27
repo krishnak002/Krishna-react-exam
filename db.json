@@ -1,0 +1,17 @@
+{
+  "recipes": [
+    {
+      "id": "hrBU2qv070w",
+      "title": "Debitis pariatur Is",
+      "ingredients": "Rerum voluptatibus a",
+      "category": "Lunch"
+    },
+    {
+      "id": "49ps2GVo5V0",
+      "title": "Officiis assumenda v",
+      "ingredients": "Commodo maiores reru",
+      "category": "Lunch"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
